@@ -1,0 +1,317 @@
+/* ═══════════════════════════════════════ */
+/* My Home Group — Mobile Optimized CSS    */
+/* ═══════════════════════════════════════ */
+
+/* ─── Reset & Base ─── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  /* Safe area insets for notched phones */
+  padding-env: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Typography ─── */
+.font-tartuffo {
+  font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+}
+
+.font-montserrat {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* ─── Loader Animation ─── */
+@keyframes loaderShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(360%);
+  }
+}
+
+/* ─── Header Styles ─── */
+#site-header {
+  transition: background-color 0.5s ease, border-color 0.5s ease, backdrop-filter 0.5s ease;
+}
+
+#site-header.scrolled {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border-bottom-color: rgba(0, 0, 0, 0.08) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+#site-header.scrolled button,
+#site-header.scrolled a:not([href="#footer"]) {
+  color: #333 !important;
+}
+
+#site-header.scrolled button span span,
+#site-header.scrolled .menu-hamburger-line {
+  background-color: #333 !important;
+}
+
+#site-header.scrolled button,
+#site-header.scrolled a.md\:inline-flex {
+  background: rgba(0, 0, 0, 0.05);
+  border-color: rgba(0, 0, 0, 0.15);
+}
+
+/* ─── Menu Drawer ─── */
+#menu-overlay.is-open {
+  pointer-events: auto !important;
+}
+
+#menu-overlay.is-open #menu-backdrop {
+  opacity: 0.5 !important;
+}
+
+#menu-overlay.is-open #menu-drawer {
+  transform: translateX(0) !important;
+}
+
+.menu-link {
+  opacity: 0;
+  transform: translateX(30px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+              color 0.5s ease;
+}
+
+#menu-overlay.is-open .menu-link {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Stagger the menu links */
+#menu-overlay.is-open .menu-link:nth-child(1) { transition-delay: 0.1s; }
+#menu-overlay.is-open .menu-link:nth-child(2) { transition-delay: 0.15s; }
+#menu-overlay.is-open .menu-link:nth-child(3) { transition-delay: 0.2s; }
+#menu-overlay.is-open .menu-link:nth-child(4) { transition-delay: 0.25s; }
+#menu-overlay.is-open .menu-link:nth-child(5) { transition-delay: 0.3s; }
+#menu-overlay.is-open .menu-link:nth-child(6) { transition-delay: 0.35s; }
+#menu-overlay.is-open .menu-link:nth-child(7) { transition-delay: 0.4s; }
+#menu-overlay.is-open .menu-link:nth-child(8) { transition-delay: 0.45s; }
+#menu-overlay.is-open .menu-link:nth-child(9) { transition-delay: 0.5s; }
+
+/* ─── Hero Loader ─── */
+#hero-loader {
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#hero-loader.hidden-loader {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* ─── Swiper Overrides ─── */
+.swiper {
+  overflow: hidden;
+}
+
+/* Why My Home Swiper - fade effect on mobile */
+.whymyhome-swiper .swiper-slide {
+  opacity: 0 !important;
+  transition: opacity 0.6s ease;
+}
+
+.whymyhome-swiper .swiper-slide-active {
+  opacity: 1 !important;
+}
+
+/* Featured Projects - center active slide */
+.featured-swiper .swiper-slide {
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+/* Verticals Swiper */
+.verticals-swiper .swiper-slide {
+  opacity: 0.4;
+  transition: opacity 0.5s ease;
+}
+
+.verticals-swiper .swiper-slide-active {
+  opacity: 1;
+}
+
+/* ─── Who We Are Clip Path ─── */
+#whoweare-reveal {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 0s;
+}
+
+/* ─── Statistics Counter Animation ─── */
+[data-count] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ─── Scroll Reveal Animations ─── */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── Mobile-Specific Optimizations ─── */
+
+/* Ensure minimum touch target sizes */
+@media (max-width: 767px) {
+  button,
+  a[href],
+  [role="button"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* Better text readability on small screens */
+  p {
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    word-break: break-word;
+  }
+
+  /* Prevent horizontal scroll */
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Footer links better spacing for touch */
+  footer li a {
+    padding-block: 4px;
+    display: inline-block;
+  }
+
+  /* Hero section mobile tweaks */
+  #hero h1 span:last-child {
+    line-height: 1.2;
+  }
+}
+
+/* Small phones (320px) */
+@media (max-width: 374px) {
+  #hero h1 span:first-child {
+    font-size: 16px;
+  }
+  #hero h1 span:last-child {
+    font-size: 26px;
+  }
+  #hero p {
+    font-size: 11px;
+  }
+
+  /* Tighter stats on very small screens */
+  #statistics .grid-cols-3 {
+    gap: 4px;
+  }
+}
+
+/* Safe area padding for footer on notched phones */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+  footer {
+    padding-bottom: calc(40px + env(safe-area-inset-bottom));
+  }
+  
+  @media (min-width: 1024px) {
+    footer {
+      padding-bottom: calc(2.083vw + env(safe-area-inset-bottom));
+    }
+  }
+}
+
+/* ─── Swiper Mobile Touch ─── */
+@media (max-width: 1023px) {
+  .whymyhome-swiper {
+    position: relative !important;
+    height: auto !important;
+    min-height: 920px;
+  }
+
+  .whymyhome-swiper .swiper-wrapper {
+    height: 100%;
+  }
+
+  .whymyhome-swiper .swiper-slide {
+    height: 100% !important;
+    min-height: 920px;
+  }
+}
+
+/* ─── Improve focus states for accessibility ─── */
+:focus-visible {
+  outline: 2px solid #ef493d;
+  outline-offset: 2px;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #ef493d;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ─── Smooth image loading ─── */
+img {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+img[loading="lazy"]:not(.loaded) {
+  opacity: 0;
+}
+
+img.loaded,
+img:not([loading="lazy"]) {
+  opacity: 1;
+}
+
+/* Use JS to add .loaded class when images finish loading */
+
+/* ─── Scrollbar Styling ─── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #999;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}
+
+/* ─── Print Styles ─── */
+@media print {
+  #site-header,
+  #menu-overlay,
+  #hero-loader,
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: none !important;
+  }
+}

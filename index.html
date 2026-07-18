@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=5" />
+  <title>My Home Group — Hyderabad's Pinnacle of Gated Elegance</title>
+  <meta name="keywords" content="My Home Group, luxury apartments Hyderabad, gated community Hyderabad, premium real estate, Kokapet, Tellapur, Financial District" />
+  <meta name="description" content="Discover 25 iconic sanctuaries crafted since 1981. My Home Group delivers award-winning sustainable luxury homes across Hyderabad." />
+  <link rel="canonical" href="https://myhomegroup.in/" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="My Home Group — Hyderabad's Pinnacle of Gated Elegance" />
+  <meta property="og:description" content="Discover 25 iconic sanctuaries crafted since 1981. My Home Group delivers award-winning sustainable luxury homes across Hyderabad." />
+  <meta property="og:url" content="https://myhomegroup.in/" />
+  <meta property="og:image" content="http://65.1.74.145:3132/uploads/hero_tower_57fd5b345e.jpg" />
+  <meta name="twitter:title" content="My Home Group — Hyderabad's Pinnacle of Gated Elegance" />
+  <meta name="twitter:description" content="Discover 25 iconic sanctuaries crafted since 1981. My Home Group delivers award-winning sustainable luxury homes across Hyderabad." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "My Home Group",
+    "url": "https://myhomegroup.in/",
+    "logo": "http://65.1.74.145:3000/assets/myhome/logo.svg",
+    "sameAs": []
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="http://65.1.74.145:3000/assets/myhome/logo.svg" />
+  <link rel="apple-touch-icon" href="http://65.1.74.145:3000/assets/myhome/logo.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          screens: {
+            'xs': '425px',
+            'sm': '9999px',
+            'md': '9999px',
+            'lg': '9999px',
+            'xl': '9999px',
+            '2xl': '9999px',
+          },
+          colors: {
+            'mh-red': '#ef493d',
+            'mh-dark': '#2a2828',
+          },
+          fontFamily: {
+            montserrat: ['Montserrat', 'sans-serif'],
+            tartuffo: ['"Cormorant Garamond"', '"Playfair Display"', 'serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js" defer></script>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Preload key images -->
+  <link rel="preload" href="http://65.1.74.145:3132/uploads/hero_tower_57fd5b345e.jpg" as="image" fetchpriority="high" />
+  <link rel="preload" href="http://65.1.74.145:3132/uploads/hero_bg_c691d606ab.jpg" as="image" fetchpriority="high" />
+  <link rel="preload" href="http://65.1.74.145:3000/assets/myhome/logo.svg" as="image" fetchpriority="high" />
+  
+</head>
+<body class="bg-white text-[#333] relative">
+<div class="overflow-x-clip w-full relative min-h-screen">
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- HEADER                                  -->
+  <!-- ═══════════════════════════════════════ -->
+  <header id="site-header" class="fixed inset-x-0 top-0 z-[60] transition-all duration-500 bg-white/10 backdrop-blur-[6px] border-b border-white/30">
+    <div class="relative h-[66px] md:h-[80px] lg:h-[5.77vw] flex items-center px-5 md:px-10 lg:px-[8.333vw]">
+      <!-- Mobile Logo -->
+      <a class="md:hidden block" href="#">
+        <img alt="My Home Group" width="137" height="72"
+          class="w-[70px] h-auto select-none drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]"
+          src="http://65.1.74.145:3000/assets/myhome/logo.svg" />
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button type="button" aria-label="Menu" id="menu-btn-mobile"
+        class="md:hidden ml-auto group flex items-center gap-[12px] text-white bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-[16px] py-[10px] min-h-[44px] hover:bg-white/20 transition-colors duration-300">
+        <span class="relative flex flex-col gap-[4px] w-[24px] h-[14px] justify-center">
+          <span class="block h-[1.5px] w-full bg-white transition-transform duration-500 group-hover:translate-y-[1px]"></span>
+          <span class="block h-[1.5px] w-[70%] ml-auto bg-white transition-all duration-500 group-hover:w-full"></span>
+          <span class="block h-[1.5px] w-full bg-white transition-transform duration-500 group-hover:-translate-y-[1px]"></span>
+        </span>
+      </button>
+
+      <!-- Desktop Contact Us -->
+      <a class="hidden md:inline-flex items-center font-montserrat font-medium capitalize text-white text-[14px] lg:text-[0.833vw] tracking-[0.08em] relative group bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-[20px] py-[10px] lg:px-[1.302vw] lg:py-[0.625vw] hover:bg-white/20 transition-colors duration-300"
+        href="#footer">
+        <span>Contact Us</span>
+        <span class="ml-2 block w-0 h-px bg-white transition-all duration-500 group-hover:w-6"></span>
+      </a>
+
+      <!-- Desktop Center Logo -->
+      <a class="hidden md:block absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2" href="#">
+        <img alt="My Home Group" width="137" height="72"
+          class="w-[100px] lg:w-[7.135vw] h-auto select-none drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]"
+          src="http://65.1.74.145:3000/assets/myhome/logo.svg" />
+      </a>
+
+      <!-- Desktop Menu Button -->
+      <button type="button" aria-label="Menu" id="menu-btn-desktop"
+        class="hidden md:flex ml-auto group items-center gap-3 lg:gap-[0.781vw] text-white bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-[18px] py-[10px] lg:px-[1.042vw] lg:py-[0.625vw] hover:bg-white/20 transition-colors duration-300">
+        <span class="relative flex flex-col gap-[3px] w-[24px] lg:w-[1.459vw] h-[12px] justify-center">
+          <span class="block h-[1.5px] w-full bg-white transition-transform duration-500 group-hover:translate-y-[1px]"></span>
+          <span class="block h-[1.5px] w-[70%] bg-white transition-all duration-500 group-hover:w-full"></span>
+          <span class="block h-[1.5px] w-full bg-white transition-transform duration-500 group-hover:-translate-y-[1px]"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- SLIDE-OUT MENU DRAWER                   -->
+  <!-- ═══════════════════════════════════════ -->
+  <div id="menu-overlay" class="fixed inset-0 z-[80] pointer-events-none">
+    <div id="menu-backdrop" class="absolute inset-0 bg-black transition-opacity duration-500 opacity-0"></div>
+    <aside id="menu-drawer" class="absolute top-0 right-0 h-full w-full sm:w-[440px] bg-mh-dark text-white transform transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] translate-x-full overflow-y-auto">
+      <div class="flex items-center justify-between px-6 sm:px-8 md:px-12 py-8">
+        <img alt="My Home Group" width="110" height="58" class="h-auto w-[100px]"
+          src="http://65.1.74.145:3000/assets/myhome/logo.svg" />
+        <button id="menu-close" aria-label="Close" class="w-11 h-11 min-w-[44px] min-h-[44px] rounded-full border border-white/40 flex items-center justify-center hover:bg-mh-red hover:border-mh-red transition-colors duration-300">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M1 1L13 13M13 1L1 13" stroke="currentColor" stroke-width="1.5"></path>
+          </svg>
+        </button>
+      </div>
+      <nav class="px-6 sm:px-8 md:px-12 py-6 flex flex-col gap-1 pb-20">
+        <a class="menu-link group inline-flex items-center justify-between border-b border-white/10 py-[14px] sm:py-[10px] font-tartuffo text-[20px] sm:text-[18px] md:text-[22px] capitalize tracking-wide hover:text-mh-red transition-colors duration-500" href="#who-we-are">
+          <span>About Us</span>
+          <span class="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500">→</span>
+        </a>
+        <a class="menu-link group inline-flex items-center justify-between border-b border-white/10 py-[14px] sm:py-[10px] font-tartuffo text-[20px] sm:text-[18px] md:text-[22px] capitalize tracking-wide hover:text-mh-red transition-colors duration-500" href="#featured">
+          <span>Our Projects</span>
+          <span class="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500">→</span>
+        </a>
+        <a class="menu-link group inline-flex items-center justify-between border-b border-white/10 py-[14px] sm:py-[10px] font-tartuffo text-[20px] sm:text-[18px] md:text-[22px] capitalize tracking-wide hover:text-mh-red transition-colors duration-500" href="#verticals">
+          <span>Verticals</span>
+          <span class="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500">→</span>
+        </a>
+        <a class="menu-link group inline-flex items-center justify-between border-b border-white/10 py-[14px] sm:py-[10px] font-tartuffo text-[20px] sm:text-[18px] md:text-[22px] capitalize tracking-wide hover:text-mh-red transition-colors duration-500" href="#testimonials">
+          <span>Testimonials</span>
+          <span class="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500">→</span>
+        </a>
+        <a class="menu-link group inline-flex items-center justify-between border-b border-white/10 py-[14px] sm:py-[10px] font-tartuffo text-[20px] sm:text-[18px] md:text-[22px] capitalize tracking-wide hover:text-mh-red transition-colors duration-500" href="#footer">
+          <span>Career</span>
+          <span class="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500">→</span>
+        </a>
+        <a class="menu-link group inline-flex items-center justify-between border-b border-white/10 py-[14px] sm:py-[10px] font-tartuffo text-[20px] sm:text-[18px] md:text-[22px] capitalize tracking-wide hover:text-mh-red transition-colors duration-500" href="#footer">
+          <span>CSR</span>
+          <span class="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500">→</span>
+        </a>
+        <a class="menu-link group inline-flex items-center justify-between border-b border-white/10 py-[14px] sm:py-[10px] font-tartuffo text-[20px] sm:text-[18px] md:text-[22px] capitalize tracking-wide hover:text-mh-red transition-colors duration-500" href="#footer">
+          <span>NRI</span>
+          <span class="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500">→</span>
+        </a>
+        <a class="menu-link group inline-flex items-center justify-between border-b border-white/10 py-[14px] sm:py-[10px] font-tartuffo text-[20px] sm:text-[18px] md:text-[22px] capitalize tracking-wide hover:text-mh-red transition-colors duration-500" href="#footer">
+          <span>Blogs</span>
+          <span class="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500">→</span>
+        </a>
+        <a class="menu-link group inline-flex items-center justify-between border-b border-white/10 py-[14px] sm:py-[10px] font-tartuffo text-[20px] sm:text-[18px] md:text-[22px] capitalize tracking-wide hover:text-mh-red transition-colors duration-500" href="#footer">
+          <span>News &amp; Media</span>
+          <span class="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500">→</span>
+        </a>
+      </nav>
+    </aside>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- MAIN CONTENT                            -->
+  <!-- ═══════════════════════════════════════ -->
+  <main class="relative w-full overflow-x-clip">
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- HERO SECTION                            -->
+    <!-- ═══════════════════════════════════════ -->
+    <section data-section="hero" id="hero" class="relative w-full overflow-hidden bg-mh-dark h-[100svh] min-h-[640px]">
+      <!-- BG Image -->
+      <div class="absolute inset-0 will-change-transform">
+        <img alt="My Home Group flagship tower at twilight"
+          class="lg:hidden object-cover object-bottom absolute inset-0 w-full h-full"
+          src="http://65.1.74.145:3132/uploads/hero_tower_57fd5b345e.jpg" />
+        <img alt="My Home Group flagship tower at twilight"
+          class="hidden lg:block object-cover object-bottom absolute inset-0 w-full h-full"
+          src="http://65.1.74.145:3132/uploads/hero_tower_57fd5b345e.jpg" />
+        <div class="absolute inset-0 bg-black/15"></div>
+        <div class="absolute inset-x-0 top-0 h-[35%] bg-gradient-to-b from-black/45 via-black/15 to-transparent"></div>
+        <div class="absolute inset-x-0 bottom-0 h-[55%] bg-gradient-to-t from-black/55 via-black/20 to-transparent"></div>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="absolute inset-x-0 bottom-0 z-[5] px-5 md:px-12 lg:px-[8.333vw] pb-[40px] sm:pb-12 md:pb-14 lg:pb-[7.291vw]">
+        <div class="flex flex-col gap-[14px] sm:gap-6 md:gap-7 lg:flex-row lg:items-end lg:justify-between lg:gap-10 xl:gap-[4vw]">
+          <div class="text-white w-full lg:max-w-[52vw] xl:max-w-[51.7vw]">
+            <h1 class="font-tartuffo will-change-transform leading-[1.4] tracking-[0.025em] capitalize">
+              <span class="block text-[18px] xs:text-[20px] sm:text-[24px] md:text-[30px] lg:text-[2.083vw] tracking-[0.044em] font-light leading-[1.4]">Elevate to Exquisite Living</span>
+              <span class="block italic mt-[2px] sm:mt-1.5 md:mt-2 text-[30px] xs:text-[34px] sm:text-[40px] md:text-[48px] lg:text-[3.125vw] font-light leading-[1.25]">
+                <i class="font-light">Hyderabad's Pinnacle of Gated Elegance</i>
+              </span>
+            </h1>
+            <p class="font-montserrat font-medium mt-3 sm:mt-4 md:mt-5 lg:mt-[1.25vw] text-[12px] xs:text-[13px] md:text-[15px] lg:text-[0.938vw] leading-[22px] sm:leading-[1.65] lg:leading-[1.667vw] text-white/95 max-w-[309px] sm:max-w-[36ch] lg:max-w-none">
+              Discover 25 iconic sanctuaries crafted since 1981. Award-winning sustainable opulence awaits.
+            </p>
+          </div>
+          <a href="#footer"
+            class="group self-start lg:self-end shrink-0 inline-flex items-center justify-center lg:justify-between gap-0 lg:gap-[1.041vw] w-[152px] sm:w-[180px] lg:w-[15.354vw] h-[46px] sm:h-[50px] lg:h-[3.125vw] px-4 sm:px-5 lg:px-[1.5vw] bg-white text-mh-dark hover:bg-mh-red hover:text-white transition-colors duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]">
+            <span class="font-montserrat font-medium capitalize text-[12px] sm:text-[13px] lg:text-[0.833vw] tracking-[0.08em] whitespace-nowrap">Enquire now</span>
+            <svg viewBox="0 0 36 14" fill="none" class="hidden lg:block shrink-0 w-[32px] lg:w-[2.03vw] h-auto transition-transform duration-500 group-hover:translate-x-1.5">
+              <path d="M0 7h33M27 1l6 6-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Loader Overlay -->
+      <div id="hero-loader" class="absolute inset-0 z-[80] bg-mh-dark flex flex-col items-center justify-center will-change-transform">
+        <div class="absolute inset-0 opacity-[0.04] pointer-events-none mix-blend-overlay" style="background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>&quot;)"></div>
+        <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at center, rgba(239,73,61,0.05) 0%, transparent 55%)"></div>
+        <div class="overflow-hidden h-[80px] xs:h-[96px] sm:h-[120px] md:h-[140px] lg:h-[7.812vw] flex items-center justify-center px-5">
+          <h2 id="loader-title" class="font-tartuffo capitalize text-white text-center leading-[1] tracking-[0.04em] text-[44px] xs:text-[56px] sm:text-[72px] md:text-[88px] lg:text-[5.286vw] font-light will-change-transform">
+            Welcome HOME
+          </h2>
+        </div>
+        <div class="overflow-hidden mt-5 sm:mt-7 lg:mt-[2.083vw] h-[24px] sm:h-[32px] md:h-[40px] lg:h-[2.5vw] px-5">
+          <p id="loader-subtitle" class="font-montserrat font-normal uppercase text-white/90 text-center text-[10px] xs:text-[11px] sm:text-[14px] md:text-[18px] lg:text-[1.458vw] tracking-[0.22em] sm:tracking-[0.28em] md:tracking-[0.32em] leading-[1.3] will-change-transform">
+            Where life finds its rhythm
+          </p>
+        </div>
+        <div class="absolute bottom-12 md:bottom-16 left-1/2 -translate-x-1/2 w-[220px] md:w-[260px] h-px bg-white/15 overflow-hidden">
+          <span class="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-white/90 to-transparent animate-[loaderShimmer_2.2s_ease-in-out_infinite]"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- WHO WE ARE SECTION                      -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="who-we-are" class="relative w-full bg-[#FAFAFA] overflow-hidden py-16 px-6">
+      
+      <!-- Label -->
+      <div class="flex items-center gap-3 text-mh-red mb-8">
+        <span class="block w-8 h-px bg-current"></span>
+        <span class="font-montserrat font-medium uppercase text-xs tracking-widest text-mh-red">Our Story</span>
+      </div>
+
+      <div class="relative w-full aspect-[4/5] rounded-[28px] overflow-hidden shadow-[0_20px_50px_-15px_rgba(0,0,0,0.15)] mb-[-80px]">
+        <img alt="My Home Group property at twilight" loading="lazy" class="object-cover object-bottom w-full h-full" src="http://65.1.74.145:3132/uploads/whoweare_color_8dd6a591b3.jpg" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+      </div>
+
+      <!-- Text Card -->
+      <div class="relative z-10 bg-white/85 backdrop-blur-xl border border-white/50 rounded-[24px] p-6 sm:p-8 shadow-[0_20px_40px_-20px_rgba(0,0,0,0.15)] mx-4">
+        <h2 class="font-tartuffo capitalize leading-tight tracking-wide text-[32px] sm:text-[40px] text-[#222] font-light mb-4">
+          Who We Are
+        </h2>
+        <p class="font-montserrat font-normal text-[14px] leading-relaxed text-[#555] text-justify mb-8">
+          Founded in 1981 by visionary entrepreneur Dr. Rameswar Rao, My Home Constructions began with a commitment to quality and integrity. From developing its first residential colony to pioneering landmark projects, the company transformed Hyderabad's housing landscape. Today, with 25 landmark projects, My Home continues to redefine urban living.
+        </p>
+        <a href="#featured" class="group relative inline-flex items-center justify-center overflow-hidden w-full h-[50px] rounded-full bg-mh-red shadow-[0_8px_20px_-8px_rgba(239,73,61,0.6)]">
+          <span class="relative z-[2] font-montserrat font-semibold uppercase text-[12px] tracking-[0.1em] text-white group-hover:scale-105 transition-transform duration-300">Know more</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- WHY MY HOME SECTION (Carousel)          -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="why-my-home" class="relative w-full bg-[#1A1A1A] text-white overflow-hidden py-16" data-section="why-my-home">
+      <!-- Section Heading -->
+      <div class="px-6 flex flex-col items-start gap-3 mb-10">
+        <div class="flex items-center gap-3 text-mh-red">
+          <span class="block w-8 h-px bg-current"></span>
+          <span class="font-montserrat font-medium uppercase text-xs tracking-widest text-mh-red">Why My Home</span>
+        </div>
+        <h2 class="capitalize text-white leading-[1.1] tracking-wide text-[32px] sm:text-[40px] font-tartuffo font-light max-w-[280px]">
+          Choose Unrivaled Prestige
+        </h2>
+      </div>
+
+      <!-- Swiper Carousel -->
+      <div class="swiper whymyhome-swiper !px-6 !overflow-visible">
+        <div class="swiper-wrapper flex items-stretch">
+          
+          <!-- Slide 1 -->
+          <div class="swiper-slide h-auto">
+            <div class="flex flex-col w-full h-full pb-8">
+              <div class="w-full aspect-[4/5] rounded-[24px] overflow-hidden relative shadow-[0_20px_40px_-15px_rgba(0,0,0,0.5)] border border-white/10">
+                <img alt="40+ years perfecting luxury gated living" class="object-cover object-center w-full h-full" src="http://65.1.74.145:3132/uploads/whymyhome_slide_1b_e5233e5805.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col gap-3">
+                  <h3 class="capitalize text-white tracking-wide leading-snug text-[24px] font-tartuffo font-light shadow-sm">
+                    40+ years perfecting luxury gated living
+                  </h3>
+                  <p class="font-montserrat text-white/80 text-[13px] leading-relaxed text-justify">
+                    For over four decades, My Home Constructions has created landmark gated communities built on trust and quality. Thoughtfully designed spaces shape exceptional living experiences.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="swiper-slide h-auto">
+            <div class="flex flex-col w-full h-full pb-8">
+              <div class="w-full aspect-[4/5] rounded-[24px] overflow-hidden relative shadow-[0_20px_40px_-15px_rgba(0,0,0,0.5)] border border-white/10">
+                <img alt="25 prestigious projects across Hyderabad" loading="lazy" class="object-cover object-center w-full h-full" src="http://65.1.74.145:3132/uploads/whymyhome_slide_1_7816fc9ab7.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col gap-3">
+                  <h3 class="capitalize text-white tracking-wide leading-snug text-[24px] font-tartuffo font-light shadow-sm">
+                    25 prestigious projects across Hyderabad
+                  </h3>
+                  <p class="font-montserrat text-white/80 text-[13px] leading-relaxed text-justify">
+                    With 25 landmark developments across the city, My Home Constructions has helped shape Hyderabad's evolving skyline, reflecting a commitment to innovation.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="swiper-slide h-auto">
+            <div class="flex flex-col w-full h-full pb-8">
+              <div class="w-full aspect-[4/5] rounded-[24px] overflow-hidden relative shadow-[0_20px_40px_-15px_rgba(0,0,0,0.5)] border border-white/10">
+                <img alt="Global awards: Sustainability Leader 2024" loading="lazy" class="object-cover object-center w-full h-full" src="http://65.1.74.145:3132/uploads/Whats_App_Image_2026_06_22_at_4_42_09_PM_3e0740fd03.jpeg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col gap-3">
+                  <h3 class="capitalize text-white tracking-wide leading-snug text-[24px] font-tartuffo font-light shadow-sm">
+                    Sustainability Leader 2024
+                  </h3>
+                  <p class="font-montserrat text-white/80 text-[13px] leading-relaxed text-justify">
+                    Recognized for its commitment to responsible development, My Home Constructions continues to set benchmarks in sustainable design and environmentally conscious living.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="swiper-slide h-auto">
+            <div class="flex flex-col w-full h-full pb-8">
+              <div class="w-full aspect-[4/5] rounded-[24px] overflow-hidden relative shadow-[0_20px_40px_-15px_rgba(0,0,0,0.5)] border border-white/10">
+                <img alt="IGBC Pre-Certified Gold for APAS & Sayuk" loading="lazy" class="object-cover object-center w-full h-full" src="http://65.1.74.145:3132/uploads/frame_2_4810bd1656.png" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 w-full p-6 flex flex-col gap-3">
+                  <h3 class="capitalize text-white tracking-wide leading-snug text-[24px] font-tartuffo font-light shadow-sm">
+                    IGBC Pre-Certified Gold
+                  </h3>
+                  <p class="font-montserrat text-white/80 text-[13px] leading-relaxed text-justify">
+                    My Home APAS and My Home Sayuk have earned IGBC Pre Certified Gold status, reflecting our commitment to sustainable design and a greener future.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Progress Bar -->
+      <div class="absolute left-6 right-6 bottom-8 h-[3px] rounded-full overflow-hidden bg-white/10">
+        <span id="whymyhome-progress" class="absolute left-0 top-0 h-full bg-mh-red transition-all duration-700 ease-out" style="width:25%"></span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- STATISTICS SECTION                      -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="statistics" data-section="statistics" class="relative w-full bg-[#FAFAFA] overflow-hidden py-16">
+      <div class="px-6 relative z-10 flex flex-col items-center">
+        <h2 class="font-tartuffo capitalize text-[#222] text-center tracking-[0.02em] leading-tight text-[32px] sm:text-[40px] font-light mb-4">Four Decades, Measured</h2>
+        <p class="font-montserrat font-normal text-center text-[#555] text-sm leading-relaxed max-w-[400px] mb-10">
+          From our first delivery in 1981 to the skylines still rising across Hyderabad today, every square foot is a promise kept to families, to the city, to legacy.
+        </p>
+        
+        <div class="grid grid-cols-2 gap-4 w-full max-w-[400px]">
+          <div class="bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 flex flex-col items-center text-center justify-center min-h-[140px] hover:-translate-y-1 transition-transform duration-300">
+            <span class="font-tartuffo text-mh-red text-[36px] leading-[1] mb-2" data-count="25">0+</span>
+            <span class="font-montserrat font-medium text-[#444] text-[11px] uppercase tracking-wider leading-snug">Projects</span>
+          </div>
+          <div class="bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 flex flex-col items-center text-center justify-center min-h-[140px] hover:-translate-y-1 transition-transform duration-300">
+            <span class="font-tartuffo text-mh-red text-[36px] leading-[1] mb-2" data-count="34">0+</span>
+            <span class="font-montserrat font-medium text-[#444] text-[11px] uppercase tracking-wider leading-snug">Years Legacy</span>
+          </div>
+          <div class="bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 flex flex-col items-center text-center justify-center min-h-[140px] hover:-translate-y-1 transition-transform duration-300">
+            <span class="font-tartuffo text-mh-red text-[36px] leading-[1] mb-2" data-count="36">0+</span>
+            <span class="font-montserrat font-medium text-[#444] text-[11px] uppercase tracking-wider leading-snug">Million Sq Ft Delivered</span>
+          </div>
+          <div class="bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 flex flex-col items-center text-center justify-center min-h-[140px] hover:-translate-y-1 transition-transform duration-300">
+            <span class="font-tartuffo text-mh-red text-[36px] leading-[1] mb-2" data-count="37">0+</span>
+            <span class="font-montserrat font-medium text-[#444] text-[11px] uppercase tracking-wider leading-snug">Million Sq Ft Under Const.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- VERTICALS SECTION                       -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="verticals" data-section="verticals" class="relative w-full bg-white overflow-hidden py-16">
+      <!-- Label -->
+      <div class="px-6 flex items-center gap-3 text-mh-red mb-6">
+        <span class="block w-8 h-px bg-current"></span>
+        <span class="font-montserrat font-medium uppercase text-xs tracking-widest text-mh-red">Verticals</span>
+      </div>
+
+      <div class="px-6 mb-8">
+        <h2 class="font-tartuffo capitalize text-[#222] tracking-wide leading-tight text-[32px] sm:text-[40px] font-light">
+          Where Stories Begin
+        </h2>
+      </div>
+
+      <!-- Verticals Carousel -->
+      <div class="swiper verticals-swiper !px-6 !overflow-visible">
+        <div class="swiper-wrapper flex items-stretch">
+          <!-- Vertical Card 1 -->
+          <div class="swiper-slide h-auto">
+            <div class="flex flex-col h-full bg-[#FAFAFA] rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 pb-6">
+              <div class="relative w-full aspect-[16/10] shrink-0">
+                <img alt="Real Estate & Developments" loading="lazy" class="object-cover object-center absolute inset-0 w-full h-full" src="http://65.1.74.145:3132/uploads/whymyhome_slide_1b_e5233e5805.jpg" />
+              </div>
+              <div class="flex flex-col flex-1 px-6 pt-6">
+                <span class="font-tartuffo text-mh-red text-[32px] leading-none font-light mb-2">01</span>
+                <h3 class="font-tartuffo capitalize text-[#222] text-[22px] leading-tight font-light mb-3">Real Estate & Developments</h3>
+                <p class="font-montserrat font-normal text-[#666] text-[13px] leading-relaxed text-justify mb-6 flex-1">
+                  For Over Three Decades, My Home Constructions Has Been Creating Quality Developments And Lasting Relationships Built On Trust. Its Commitment To Excellence Continues To Shape Modern Residential And Commercial Spaces.
+                </p>
+                <div class="flex items-center gap-4 mt-auto">
+                  <button type="button" aria-label="Previous" class="verticals-prev group inline-flex items-center justify-center rounded-full border border-gray-300 text-gray-500 w-11 h-11 transition-colors hover:bg-mh-red hover:border-mh-red hover:text-white">
+                    <svg viewBox="0 0 22 14" fill="none" class="w-4"><path d="M0.293 6.293L6.586 0 8 1.414 4.414 5 22 5v2H4.414L8 10.586 6.586 12 .293 5.707a1 1 0 010-1.414z" fill="currentColor"></path></svg>
+                  </button>
+                  <button type="button" aria-label="Next" class="verticals-next group inline-flex items-center justify-center rounded-full border border-gray-300 text-gray-500 w-11 h-11 transition-colors hover:bg-mh-red hover:border-mh-red hover:text-white">
+                    <svg viewBox="0 0 22 14" fill="none" class="w-4"><path d="M21.707 7.707L15.414 14 14 12.586 17.586 9H0V7h17.586L14 3.414 15.414 2l6.293 6.293a1 1 0 010 1.414z" fill="currentColor"></path></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Vertical Card 2 -->
+          <div class="swiper-slide h-auto">
+            <div class="flex flex-col h-full bg-[#FAFAFA] rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 pb-6">
+              <div class="relative w-full aspect-[16/10] shrink-0">
+                <img alt="Infrastructure" loading="lazy" class="object-cover object-center absolute inset-0 w-full h-full" src="http://65.1.74.145:3132/uploads/whymyhome_slide_1_7816fc9ab7.jpg" />
+              </div>
+              <div class="flex flex-col flex-1 px-6 pt-6">
+                <span class="font-tartuffo text-mh-red text-[32px] leading-none font-light mb-2">02</span>
+                <h3 class="font-tartuffo capitalize text-[#222] text-[22px] leading-tight font-light mb-3">Infrastructure & Engineering</h3>
+                <p class="font-montserrat font-normal text-[#666] text-[13px] leading-relaxed text-justify mb-6 flex-1">
+                  Driving progress through world-class infrastructure projects. From highways to power plants, My Home Group builds the backbone of modern development.
+                </p>
+                <div class="flex items-center gap-4 mt-auto">
+                  <button type="button" aria-label="Previous" class="verticals-prev group inline-flex items-center justify-center rounded-full border border-gray-300 text-gray-500 w-11 h-11 transition-colors hover:bg-mh-red hover:border-mh-red hover:text-white">
+                    <svg viewBox="0 0 22 14" fill="none" class="w-4"><path d="M0.293 6.293L6.586 0 8 1.414 4.414 5 22 5v2H4.414L8 10.586 6.586 12 .293 5.707a1 1 0 010-1.414z" fill="currentColor"></path></svg>
+                  </button>
+                  <button type="button" aria-label="Next" class="verticals-next group inline-flex items-center justify-center rounded-full border border-gray-300 text-gray-500 w-11 h-11 transition-colors hover:bg-mh-red hover:border-mh-red hover:text-white">
+                    <svg viewBox="0 0 22 14" fill="none" class="w-4"><path d="M21.707 7.707L15.414 14 14 12.586 17.586 9H0V7h17.586L14 3.414 15.414 2l6.293 6.293a1 1 0 010 1.414z" fill="currentColor"></path></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- FEATURED PROJECTS SECTION               -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="featured" data-section="featured" class="relative w-full bg-[#FAFAFA] overflow-hidden py-16">
+      
+      <!-- Label -->
+      <div class="px-6 flex items-center gap-3 text-mh-red mb-6">
+        <span class="block w-8 h-px bg-current"></span>
+        <span class="font-montserrat font-medium uppercase text-xs tracking-widest text-mh-red">Projects</span>
+      </div>
+
+      <div class="px-6 mb-10">
+        <h2 class="font-tartuffo capitalize text-[#222] tracking-wide leading-tight text-[32px] sm:text-[40px] font-light">
+          Iconic Residences
+        </h2>
+      </div>
+
+      <!-- Projects Carousel -->
+      <div class="swiper featured-swiper !px-6 !overflow-visible">
+        <div class="swiper-wrapper flex items-stretch">
+          
+          <!-- Project Slide: My Home Sayuk -->
+          <div class="swiper-slide h-auto">
+            <div class="flex flex-col h-full bg-white rounded-[24px] overflow-hidden shadow-[0_12px_40px_rgb(0,0,0,0.06)] border border-gray-100 p-3 pb-6">
+              <div class="relative w-full aspect-[4/3] rounded-[16px] overflow-hidden shadow-inner">
+                <img alt="My Home Sayuk" loading="lazy" class="object-cover object-bottom absolute inset-0 w-full h-full transform transition-transform duration-700 hover:scale-105" src="http://65.1.74.145:3132/uploads/Elevation_View_4_1_94fc135aa3.png" />
+              </div>
+              <div class="flex flex-col flex-1 items-center text-center mt-6 px-4">
+                <h3 class="capitalize text-[#222] text-[24px] font-tartuffo font-light mb-2">My Home Sayuk</h3>
+                <p class="font-montserrat font-normal text-[#666] text-[12px] leading-relaxed mb-6 flex-1">2, 2.5 &amp; 3 BHK Premium Lifestyle Apartments, Tellapur</p>
+                <a href="#" class="inline-flex items-center justify-center w-full max-w-[200px] h-[44px] rounded-full bg-white border border-mh-red text-mh-red font-montserrat font-semibold uppercase text-[11px] tracking-widest transition-colors hover:bg-mh-red hover:text-white mt-auto">
+                  Know More
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Project Slide: My Home Apas -->
+          <div class="swiper-slide h-auto">
+            <div class="flex flex-col h-full bg-white rounded-[24px] overflow-hidden shadow-[0_12px_40px_rgb(0,0,0,0.06)] border border-gray-100 p-3 pb-6">
+              <div class="relative w-full aspect-[4/3] rounded-[16px] overflow-hidden shadow-inner">
+                <img alt="My Home Apas" loading="lazy" class="object-cover object-bottom absolute inset-0 w-full h-full transform transition-transform duration-700 hover:scale-105" src="http://65.1.74.145:3132/uploads/Elevation_View_5_4_7270638794.png" />
+              </div>
+              <div class="flex flex-col flex-1 items-center text-center mt-6 px-4">
+                <h3 class="capitalize text-[#222] text-[24px] font-tartuffo font-light mb-2">My Home Apas</h3>
+                <p class="font-montserrat font-normal text-[#666] text-[12px] leading-relaxed mb-6 flex-1">3 BHK flats for sale at My Home Apas in Kokapet, Hyderabad.</p>
+                <a href="#" class="inline-flex items-center justify-center w-full max-w-[200px] h-[44px] rounded-full bg-white border border-mh-red text-mh-red font-montserrat font-semibold uppercase text-[11px] tracking-widest transition-colors hover:bg-mh-red hover:text-white mt-auto">
+                  Know More
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Slide: My Home Avali -->
+          <div class="swiper-slide h-auto">
+            <div class="flex flex-col h-full bg-white rounded-[24px] overflow-hidden shadow-[0_12px_40px_rgb(0,0,0,0.06)] border border-gray-100 p-3 pb-6">
+              <div class="relative w-full aspect-[4/3] rounded-[16px] overflow-hidden shadow-inner">
+                <img alt="My Home Avali" loading="lazy" class="object-cover object-bottom absolute inset-0 w-full h-full transform transition-transform duration-700 hover:scale-105" src="http://65.1.74.145:3132/uploads/Elevation_View_4_2_54445653ff.png" />
+              </div>
+              <div class="flex flex-col flex-1 items-center text-center mt-6 px-4">
+                <h3 class="capitalize text-[#222] text-[24px] font-tartuffo font-light mb-2">My Home Avali</h3>
+                <p class="font-montserrat font-normal text-[#666] text-[12px] leading-relaxed mb-6 flex-1">Luxury 3 &amp; 4 Bhk Apartments At Gopanpally, Hyderabad</p>
+                <a href="#" class="inline-flex items-center justify-center w-full max-w-[200px] h-[44px] rounded-full bg-white border border-mh-red text-mh-red font-montserrat font-semibold uppercase text-[11px] tracking-widest transition-colors hover:bg-mh-red hover:text-white mt-auto">
+                  Know More
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Slide: My Home Vipina -->
+          <div class="swiper-slide h-auto">
+            <div class="flex flex-col h-full bg-white rounded-[24px] overflow-hidden shadow-[0_12px_40px_rgb(0,0,0,0.06)] border border-gray-100 p-3 pb-6">
+              <div class="relative w-full aspect-[4/3] rounded-[16px] overflow-hidden shadow-inner">
+                <img alt="My Home Vipina" loading="lazy" class="object-cover object-bottom absolute inset-0 w-full h-full transform transition-transform duration-700 hover:scale-105" src="http://65.1.74.145:3132/uploads/Elevation_View_4_3_cf56b10f3b.png" />
+              </div>
+              <div class="flex flex-col flex-1 items-center text-center mt-6 px-4">
+                <h3 class="capitalize text-[#222] text-[24px] font-tartuffo font-light mb-2">My Home Vipina</h3>
+                <p class="font-montserrat font-normal text-[#666] text-[12px] leading-relaxed mb-6 flex-1">2 BHK and 3 BHK flats for sale in Hyderabad.</p>
+                <a href="#" class="inline-flex items-center justify-center w-full max-w-[200px] h-[44px] rounded-full bg-white border border-mh-red text-mh-red font-montserrat font-semibold uppercase text-[11px] tracking-widest transition-colors hover:bg-mh-red hover:text-white mt-auto">
+                  Know More
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Slide: My Home Tarkshya -->
+          <div class="swiper-slide h-auto">
+            <div class="flex flex-col h-full bg-white rounded-[24px] overflow-hidden shadow-[0_12px_40px_rgb(0,0,0,0.06)] border border-gray-100 p-3 pb-6">
+              <div class="relative w-full aspect-[4/3] rounded-[16px] overflow-hidden shadow-inner">
+                <img alt="My Home Tarkshya" loading="lazy" class="object-cover object-bottom absolute inset-0 w-full h-full transform transition-transform duration-700 hover:scale-105" src="http://65.1.74.145:3132/uploads/overview_5_bcb28ef1f0.png" />
+              </div>
+              <div class="flex flex-col flex-1 items-center text-center mt-6 px-4">
+                <h3 class="capitalize text-[#222] text-[24px] font-tartuffo font-light mb-2">My Home Tarkshya</h3>
+                <p class="font-montserrat font-normal text-[#666] text-[12px] leading-relaxed mb-6 flex-1">3 BHK Flats in Kokapet</p>
+                <a href="#" class="inline-flex items-center justify-center w-full max-w-[200px] h-[44px] rounded-full bg-white border border-mh-red text-mh-red font-montserrat font-semibold uppercase text-[11px] tracking-widest transition-colors hover:bg-mh-red hover:text-white mt-auto">
+                  Know More
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div class="mt-8 flex items-center justify-center gap-4">
+        <button type="button" aria-label="Previous project" class="featured-prev flex items-center justify-center rounded-full border border-gray-300 text-gray-500 w-12 h-12 transition-colors hover:bg-mh-red hover:border-mh-red hover:text-white shadow-sm">
+          <svg viewBox="0 0 22 14" fill="none" class="w-4"><path d="M0.293 6.293L6.586 0 8 1.414 4.414 5 22 5v2H4.414L8 10.586 6.586 12 .293 5.707a1 1 0 010-1.414z" fill="currentColor"></path></svg>
+        </button>
+        <button type="button" aria-label="Next project" class="featured-next flex items-center justify-center rounded-full border border-gray-300 text-gray-500 w-12 h-12 transition-colors hover:bg-mh-red hover:border-mh-red hover:text-white shadow-sm">
+          <svg viewBox="0 0 22 14" fill="none" class="w-4"><path d="M21.707 7.707L15.414 14 14 12.586 17.586 9H0V7h17.586L14 3.414 15.414 2l6.293 6.293a1 1 0 010 1.414z" fill="currentColor"></path></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- TESTIMONIALS SECTION                    -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="testimonials" data-section="testimonials" class="relative w-full bg-white overflow-hidden py-16">
+      
+      <!-- Label -->
+      <div class="px-6 flex items-center gap-3 text-mh-red mb-6">
+        <span class="block w-8 h-px bg-current"></span>
+        <span class="font-montserrat font-medium uppercase text-xs tracking-widest text-mh-red">Testimonials</span>
+      </div>
+
+      <!-- Header -->
+      <div class="px-6 mb-10">
+        <h2 class="font-tartuffo capitalize text-[#222] tracking-wide leading-tight text-[32px] sm:text-[40px] font-light mb-4">
+          Trust, in their words
+        </h2>
+        <p class="font-montserrat font-normal text-[#555] text-sm leading-relaxed max-w-[400px]">
+          Real stories from real homeowners because the best proof of what we build is how it feels to live there.
+        </p>
+      </div>
+
+      <!-- Testimonials Carousel -->
+      <div class="swiper testimonials-swiper !px-6 !overflow-visible">
+        <div class="swiper-wrapper flex items-stretch">
+          
+          <!-- Testimonial 1 -->
+          <div class="swiper-slide h-auto w-[90%] sm:w-[70%]">
+            <div class="flex flex-col h-full bg-[#FAFAFA] rounded-[24px] overflow-hidden shadow-[0_12px_40px_rgb(0,0,0,0.06)] border border-gray-100 pb-6">
+              <div class="relative w-full aspect-[4/5] rounded-[16px] overflow-hidden m-2 shadow-sm">
+                <img alt="Testimonial" loading="lazy" class="object-cover object-center absolute inset-0 w-full h-full transform transition-transform duration-700 hover:scale-105" src="http://65.1.74.145:3132/uploads/Thumbnail_1_4b008837bd.png" />
+                <div class="absolute inset-0 bg-black/10"></div>
+                <a href="https://www.youtube.com/watch?v=v0DeglE0PuY" target="_blank" rel="noopener" class="absolute inset-0 m-auto inline-flex items-center justify-center w-14 h-14 rounded-full text-white shadow-lg transition-transform duration-500 hover:scale-110" style="background:#ef493d">
+                  <svg class="w-4 h-4 ml-1" viewBox="0 0 22 22" fill="currentColor"><path d="M6 4.5v13l11-6.5-11-6.5z"></path></svg>
+                </a>
+              </div>
+              <div class="flex flex-col flex-1 px-6 pt-4">
+                <svg class="w-8 h-8 text-mh-red opacity-20 mb-4" viewBox="0 0 36 36" fill="currentColor"><path d="M14 9c-4.4 0-8 3.6-8 8v10h10V17h-6c0-3.3 2.7-6 6-6V9zm16 0c-4.4 0-8 3.6-8 8v10h10V17h-6c0-3.3 2.7-6 6-6V9z"></path></svg>
+                <p class="font-montserrat font-normal text-[#444] text-[13px] italic leading-relaxed">
+                  "Some choices are made once. The right ones are made again. From My Home Vipina to My Home Udyan, their journey reflects the trust built over time and the comfort of a brand that delivers."
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 2 -->
+          <div class="swiper-slide h-auto w-[90%] sm:w-[70%]">
+            <div class="flex flex-col h-full bg-[#FAFAFA] rounded-[24px] overflow-hidden shadow-[0_12px_40px_rgb(0,0,0,0.06)] border border-gray-100 pb-6">
+              <div class="relative w-full aspect-[4/5] rounded-[16px] overflow-hidden m-2 shadow-sm">
+                <img alt="Testimonial" loading="lazy" class="object-cover object-center absolute inset-0 w-full h-full transform transition-transform duration-700 hover:scale-105" src="http://65.1.74.145:3132/uploads/Thumbnail_1_1_f668266187.png" />
+                <div class="absolute inset-0 bg-black/10"></div>
+                <a href="https://www.youtube.com/watch?v=vEUVLNLqjlo" target="_blank" rel="noopener" class="absolute inset-0 m-auto inline-flex items-center justify-center w-14 h-14 rounded-full text-white shadow-lg transition-transform duration-500 hover:scale-110" style="background:#c39a3e">
+                  <svg class="w-4 h-4 ml-1" viewBox="0 0 22 22" fill="currentColor"><path d="M6 4.5v13l11-6.5-11-6.5z"></path></svg>
+                </a>
+              </div>
+              <div class="flex flex-col flex-1 px-6 pt-4">
+                <svg class="w-8 h-8 text-mh-red opacity-20 mb-4" viewBox="0 0 36 36" fill="currentColor"><path d="M14 9c-4.4 0-8 3.6-8 8v10h10V17h-6c0-3.3 2.7-6 6-6V9zm16 0c-4.4 0-8 3.6-8 8v10h10V17h-6c0-3.3 2.7-6 6-6V9z"></path></svg>
+                <p class="font-montserrat font-normal text-[#444] text-[13px] italic leading-relaxed">
+                  "Some flowers in the park always stay in bloom - just like our customers' love for us. From their first home to the next, My Home remains their developer of choice."
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 3 -->
+          <div class="swiper-slide h-auto w-[90%] sm:w-[70%]">
+            <div class="flex flex-col h-full bg-[#FAFAFA] rounded-[24px] overflow-hidden shadow-[0_12px_40px_rgb(0,0,0,0.06)] border border-gray-100 pb-6">
+              <div class="relative w-full aspect-[4/5] rounded-[16px] overflow-hidden m-2 shadow-sm">
+                <img alt="Testimonial" loading="lazy" class="object-cover object-center absolute inset-0 w-full h-full transform transition-transform duration-700 hover:scale-105" src="http://65.1.74.145:3132/uploads/Thumbnail_2_1_ab795666bc.png" />
+                <div class="absolute inset-0 bg-black/10"></div>
+                <a href="https://www.youtube.com/watch?v=3xKo_OCvqCM" target="_blank" rel="noopener" class="absolute inset-0 m-auto inline-flex items-center justify-center w-14 h-14 rounded-full text-white shadow-lg transition-transform duration-500 hover:scale-110" style="background:#ef493d">
+                  <svg class="w-4 h-4 ml-1" viewBox="0 0 22 22" fill="currentColor"><path d="M6 4.5v13l11-6.5-11-6.5z"></path></svg>
+                </a>
+              </div>
+              <div class="flex flex-col flex-1 px-6 pt-4">
+                <svg class="w-8 h-8 text-mh-red opacity-20 mb-4" viewBox="0 0 36 36" fill="currentColor"><path d="M14 9c-4.4 0-8 3.6-8 8v10h10V17h-6c0-3.3 2.7-6 6-6V9zm16 0c-4.4 0-8 3.6-8 8v10h10V17h-6c0-3.3 2.7-6 6-6V9z"></path></svg>
+                <p class="font-montserrat font-normal text-[#444] text-[13px] italic leading-relaxed">
+                  "Growing together, naturally. This journey reflects a bond that has blossomed over time, and a trust that continues to flourish."
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div class="mt-8 flex items-center justify-center gap-4">
+        <button type="button" aria-label="Previous testimonial" class="testimonial-prev flex items-center justify-center rounded-full border border-gray-300 text-gray-500 w-12 h-12 transition-colors hover:bg-mh-red hover:border-mh-red hover:text-white shadow-sm">
+          <svg viewBox="0 0 22 14" fill="none" class="w-4"><path d="M0.293 6.293L6.586 0 8 1.414 4.414 5 22 5v2H4.414L8 10.586 6.586 12 .293 5.707a1 1 0 010-1.414z" fill="currentColor"></path></svg>
+        </button>
+        <span class="font-montserrat font-medium text-[#666] text-[12px] tracking-widest" id="testimonial-counter">01 / 03</span>
+        <button type="button" aria-label="Next testimonial" class="testimonial-next flex items-center justify-center rounded-full border border-gray-300 text-gray-500 w-12 h-12 transition-colors hover:bg-mh-red hover:border-mh-red hover:text-white shadow-sm">
+          <svg viewBox="0 0 22 14" fill="none" class="w-4"><path d="M21.707 7.707L15.414 14 14 12.586 17.586 9H0V7h17.586L14 3.414 15.414 2l6.293 6.293a1 1 0 010 1.414z" fill="currentColor"></path></svg>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- FOOTER                                  -->
+  <!-- ═══════════════════════════════════════ -->
+  <footer id="footer" data-section="footer" class="relative w-full bg-mh-dark text-white overflow-hidden pt-[64px] pb-[40px] lg:pt-[6.718vw] lg:pb-[2.083vw]">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-y-[40px] gap-x-[40px] px-5 sm:px-8 lg:px-[8.854vw]">
+      <!-- Logo -->
+      <div class="lg:col-span-4 flex flex-col gap-[28px] lg:gap-[2.343vw]">
+        <a class="inline-block" href="#">
+          <img alt="My Home Group" loading="lazy" width="277" height="146"
+            class="w-[200px] sm:w-[220px] lg:w-[14.413vw] h-auto select-none"
+            src="http://65.1.74.145:3000/assets/myhome/logo-footer.svg" />
+        </a>
+      </div>
+
+      <!-- Corporate Address -->
+      <div class="lg:col-span-5 flex flex-col gap-[20px] lg:gap-[1.302vw]">
+        <h3 class="capitalize text-white text-[22px] sm:text-[26px] lg:text-[1.667vw] leading-[1.2] font-tartuffo font-normal">Corporate Address</h3>
+        <ul class="flex flex-col gap-[12px] lg:gap-[0.625vw] font-montserrat font-normal text-white/90 text-[14px] md:text-[15px] lg:text-[0.833vw] leading-[22px] md:leading-[26px] lg:leading-[1.667vw]">
+          <li>My Home Hub, JNTU — Hitech City Road,<br>Kukatpally, Hyderabad — 500072</li>
+          <li>Phone: <a href="tel:+914023050505" class="hover:text-mh-red transition-colors">+91 40 2305 0505</a></li>
+          <li>Email: <a href="mailto:info@myhomegroup.in" class="hover:text-mh-red transition-colors">info@myhomegroup.in</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="lg:col-span-3 flex flex-col gap-[20px] lg:gap-[1.302vw]">
+        <h3 class="capitalize text-white text-[22px] sm:text-[26px] lg:text-[1.667vw] leading-[1.2] font-tartuffo font-normal">Quick Links</h3>
+        <ul class="flex flex-col gap-[2px] sm:gap-[4px] lg:gap-[0.312vw] font-montserrat font-normal text-white/85 text-[14px] md:text-[15px] lg:text-[0.833vw] leading-[26px] md:leading-[28px] lg:leading-[1.667vw]">
+          <li><a class="relative inline-block hover:text-mh-red transition-colors duration-300 py-[2px]" href="#who-we-are">About Us</a></li>
+          <li><a class="relative inline-block hover:text-mh-red transition-colors duration-300 py-[2px]" href="#featured">Our Projects</a></li>
+          <li><a class="relative inline-block hover:text-mh-red transition-colors duration-300 py-[2px]" href="#footer">CSR</a></li>
+          <li><a class="relative inline-block hover:text-mh-red transition-colors duration-300 py-[2px]" href="#footer">NRI</a></li>
+          <li><a class="relative inline-block hover:text-mh-red transition-colors duration-300 py-[2px]" href="#footer">Channel Partner</a></li>
+          <li><a class="relative inline-block hover:text-mh-red transition-colors duration-300 py-[2px]" href="#footer">Career</a></li>
+          <li><a class="relative inline-block hover:text-mh-red transition-colors duration-300 py-[2px]" href="#footer">Blogs</a></li>
+          <li><a class="relative inline-block hover:text-mh-red transition-colors duration-300 py-[2px]" href="#footer">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="mt-[60px] lg:mt-[4.25vw] px-5 sm:px-8 lg:px-[8.854vw]">
+      <div class="h-px w-full bg-white/15"></div>
+      <div class="mt-[20px] lg:mt-[2.083vw] flex flex-row items-center justify-between gap-[12px] sm:gap-[20px]">
+        <p class="capitalize font-montserrat font-medium text-white/85 text-[11px] xs:text-[12px] md:text-[14px] lg:text-[0.938vw] tracking-[0.02em]">© 2026 My Home Group . All Rights Reserved</p>
+        <p class="font-montserrat font-normal text-white/75 whitespace-nowrap text-[11px] xs:text-[12px] md:text-[14px] lg:text-[0.833vw]">Created by Realatte™</p>
+      </div>
+    </div>
+  </footer>
+</div>
+
+  <!-- Custom Script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
