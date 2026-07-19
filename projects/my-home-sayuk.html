@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=5" />
+  <title>My Home Sayuk — My Home Group</title>
+  <meta name="description" content="2, 2.5 &amp; 3 BHK Premium Lifestyle Apartments, Tellapur" />
+  <link rel="icon" type="image/svg+xml" href="../assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { 'mh-red': '#ef493d', 'mh-dark': '#2a2828' },
+        fontFamily: { montserrat: ['Montserrat', 'sans-serif'], tartuffo: ['"Cormorant Garamond"', '"Playfair Display"', 'serif'] }
+      }}
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', sans-serif; -webkit-font-smoothing: antialiased; }
+    .font-tartuffo { font-family: 'Cormorant Garamond', 'Playfair Display', serif; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    @media (min-width: 768px) { .gallery-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; } }
+    .lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,0.92); display: none; align-items: center; justify-content: center; }
+    .lightbox.active { display: flex; }
+    .lightbox img { max-width: 92vw; max-height: 85vh; object-fit: contain; border-radius: 8px; }
+    .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    img[loading="lazy"]:not(.loaded) { opacity: 0; transition: opacity 0.3s; }
+    img.loaded { opacity: 1; }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #f0f0f0; }
+    ::-webkit-scrollbar-thumb { background: #999; border-radius: 3px; }
+  </style>
+</head>
+<body class="bg-white text-[#333] relative">
+
+  <!-- HEADER -->
+  <header class="fixed inset-x-0 top-0 z-[60] bg-white shadow-sm border-b border-gray-100">
+    <div class="relative h-[66px] flex items-center px-5">
+      <a href="../index.html" class="flex items-center gap-3">
+        <svg viewBox="0 0 22 14" fill="none" class="w-4 text-gray-600"><path d="M0.293 6.293L6.586 0 8 1.414 4.414 5 22 5v2H4.414L8 10.586 6.586 12 .293 5.707a1 1 0 010-1.414z" fill="currentColor"></path></svg>
+        <img alt="My Home Group" width="137" height="72" class="w-[60px] h-auto select-none" src="../assets/logo.svg" />
+      </a>
+      <a href="tel:+914023050505" class="ml-auto inline-flex items-center justify-center w-10 h-10 rounded-full bg-mh-red text-white shadow-md">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 01.97-.27 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.27.97l-2.18 2.24z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="pt-[66px]">
+    <!-- HERO -->
+    <section class="relative w-full h-[50vh] min-h-[320px] overflow-hidden bg-mh-dark">
+      <img alt="My Home Sayuk" class="absolute inset-0 w-full h-full object-cover object-center" src="../assets/Banner_3_6125f5851a.png" />
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/30"></div>
+      <div class="absolute bottom-0 inset-x-0 p-6 pb-8 z-10">
+        <nav class="font-montserrat text-white/60 text-[11px] uppercase tracking-widest mb-4">
+          <a href="../index.html" class="hover:text-white transition-colors">Home</a>
+          <span class="mx-2">/</span>
+          <a href="../index.html#featured" class="hover:text-white transition-colors">Projects</a>
+          <span class="mx-2">/</span>
+          <span class="text-white/90">My Home Sayuk</span>
+        </nav>
+        <h1 class="font-tartuffo text-white text-[36px] leading-[1.15] font-light capitalize tracking-wide">My Home Sayuk</h1>
+        <p class="font-montserrat text-white/85 text-[13px] mt-2 leading-relaxed">2, 2.5 &amp; 3 BHK Premium Lifestyle Apartments, Tellapur</p>
+      </div>
+    </section>
+
+    <!-- QUICK FACTS -->
+    <section class="bg-white border-b border-gray-100 px-6 py-5">
+      <div class="flex flex-wrap gap-x-6 gap-y-3 items-center justify-center text-center">
+        <div class="flex flex-col items-center">
+          <span class="font-tartuffo text-mh-red text-[20px] leading-none font-light">2, 2.5 &amp; 3 BHK</span>
+          <span class="font-montserrat text-[10px] text-gray-500 uppercase tracking-wider mt-1">Config</span>
+        </div>
+        <div class="w-px h-8 bg-gray-200"></div>
+        <div class="flex flex-col items-center">
+          <span class="font-tartuffo text-mh-red text-[20px] leading-none font-light">8.60 Acres</span>
+          <span class="font-montserrat text-[10px] text-gray-500 uppercase tracking-wider mt-1">Land Area</span>
+        </div>
+        <div class="w-px h-8 bg-gray-200"></div>
+        <div class="flex flex-col items-center">
+          <span class="font-tartuffo text-mh-red text-[20px] leading-none font-light">Residential</span>
+          <span class="font-montserrat text-[10px] text-gray-500 uppercase tracking-wider mt-1">Type</span>
+        </div>
+        <div class="w-px h-8 bg-gray-200"></div>
+        <div class="flex flex-col items-center">
+          <span class="inline-block px-3 py-1 rounded-full bg-green-50 text-green-700 font-montserrat font-semibold text-[10px] uppercase tracking-wider">Ongoing</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="px-6 py-12 bg-[#FAFAFA] fade-in">
+      <div class="flex items-center gap-3 text-mh-red mb-6">
+        <span class="block w-8 h-px bg-current"></span>
+        <span class="font-montserrat font-medium uppercase text-xs tracking-widest">Overview</span>
+      </div>
+      <h2 class="font-tartuffo capitalize text-[#222] tracking-wide leading-tight text-[30px] font-light mb-6">Create Your Home Story</h2>
+      <div class="font-montserrat font-normal text-[14px] leading-[1.8] text-[#555] text-justify"><p>Inspired by the traditional values of our ancestral homes, My Home Sayuk boasts of a huge central courtyard nestled in between the towers. Open and green, this is where natural elements are in flow. Sunlight, wind and cosmic energy play in this hospitable space.</p><p>Established in a thriving location, Tellapur, My Home Sayuk has the connectivity that beams with magic, ease of transport and well-planned with wide roads to Hyderabad’s most happening spots – The Wipro Junction, Gachibowli and easy access to ORR and Airport, High-end Restaurants, Malls, Schools and many more..</p><p>We are creating a seamlessly beautiful expression of how a home can be crafted to enliven every aspect of our connected lives, growing up, sharing and caring and making living better in a vibrant community.</p></div>
+    </section>
+
+    
+    <section class="px-6 py-12 bg-white fade-in">
+      <div class="flex items-center gap-3 text-mh-red mb-6">
+        <span class="block w-8 h-px bg-current"></span>
+        <span class="font-montserrat font-medium uppercase text-xs tracking-widest">Connectivity</span>
+      </div>
+      <h2 class="font-tartuffo capitalize text-[#222] tracking-wide leading-tight text-[30px] font-light mb-8">Seamlessly Connected</h2>
+      <div class="flex flex-col gap-6">
+          <div class="bg-[#FAFAFA] rounded-2xl p-5 border border-gray-100">
+            <h3 class="font-tartuffo text-mh-red text-[18px] font-light capitalize mb-3">Transport</h3>
+            <ul class="flex flex-col gap-2">
+              <li class="font-montserrat text-[13px] text-[#555] leading-relaxed flex items-start gap-2">
+                <span class="text-mh-red mt-1 shrink-0">•</span>
+                <span>Lingampally Railway Station - 7 mins</span>
+              </li><li class="font-montserrat text-[13px] text-[#555] leading-relaxed flex items-start gap-2">
+                <span class="text-mh-red mt-1 shrink-0">•</span>
+                <span>HITEC City Metro Station - 15 mins</span>
+              </li>
+            </ul>
+          </div>
+          <div class="bg-[#FAFAFA] rounded-2xl p-5 border border-gray-100">
+            <h3 class="font-tartuffo text-mh-red text-[18px] font-light capitalize mb-3">IT &amp; Corporate Hubs</h3>
+            <ul class="flex flex-col gap-2">
+              <li class="font-montserrat text-[13px] text-[#555] leading-relaxed flex items-start gap-2">
+                <span class="text-mh-red mt-1 shrink-0">•</span>
+                <span>Microsoft India, Gachibowli - 15 mins</span>
+              </li><li class="font-montserrat text-[13px] text-[#555] leading-relaxed flex items-start gap-2">
+                <span class="text-mh-red mt-1 shrink-0">•</span>
+                <span>Wipro, Gachibowli - 15 mins</span>
+              </li><li class="font-montserrat text-[13px] text-[#555] leading-relaxed flex items-start gap-2">
+                <span class="text-mh-red mt-1 shrink-0">•</span>
+                <span>Amazon Campus HYD13 - 17 mins</span>
+              </li>
+            </ul>
+          </div>
+          <div class="bg-[#FAFAFA] rounded-2xl p-5 border border-gray-100">
+            <h3 class="font-tartuffo text-mh-red text-[18px] font-light capitalize mb-3">Leisure &amp; Recreation</h3>
+            <ul class="flex flex-col gap-2">
+              <li class="font-montserrat text-[13px] text-[#555] leading-relaxed flex items-start gap-2">
+                <span class="text-mh-red mt-1 shrink-0">•</span>
+                <span>IKEA Hyderabad - 15 mins</span>
+              </li><li class="font-montserrat text-[13px] text-[#555] leading-relaxed flex items-start gap-2">
+                <span class="text-mh-red mt-1 shrink-0">•</span>
+                <span>Inorbit Mall, Madhapur - 20 mins</span>
+              </li>
+            </ul>
+          </div>
+          <div class="bg-[#FAFAFA] rounded-2xl p-5 border border-gray-100">
+            <h3 class="font-tartuffo text-mh-red text-[18px] font-light capitalize mb-3">Education</h3>
+            <ul class="flex flex-col gap-2">
+              <li class="font-montserrat text-[13px] text-[#555] leading-relaxed flex items-start gap-2">
+                <span class="text-mh-red mt-1 shrink-0">•</span>
+                <span>JNTU Hyderabad - 20 mins</span>
+              </li>
+            </ul>
+          </div></div>
+      
+      <div class="mt-8 rounded-2xl overflow-hidden shadow-lg border border-gray-100">
+        <iframe class="w-full h-[280px] border-0" loading="lazy" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.011071162593!2d78.2950206!3d17.4591842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb93f8bd736d8f%3A0x1642edd0eb361c7e!2sMy%20Home%20Sayuk!5e0!3m2!1sen!2sin"></iframe>
+      </div>
+    </section>
+    
+    <section class="px-6 py-12 bg-[#FAFAFA] fade-in">
+      <div class="flex items-center gap-3 text-mh-red mb-6">
+        <span class="block w-8 h-px bg-current"></span>
+        <span class="font-montserrat font-medium uppercase text-xs tracking-widest">Amenities</span>
+      </div>
+      <h2 class="font-tartuffo capitalize text-[#222] tracking-wide leading-tight text-[30px] font-light mb-4">Modern Living, Elevated</h2>
+      <p class="font-montserrat text-[14px] text-[#555] leading-relaxed mb-8">Every amenity is thoughtfully planned to enhance your lifestyle and create memorable everyday experiences.</p>
+      <div class="grid grid-cols-2 gap-3">
+          <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm flex items-center gap-3 hover:-translate-y-0.5 transition-transform duration-300">
+            <span class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-mh-red" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            </span>
+            <span class="font-montserrat text-[13px] text-[#444] leading-snug">Cycling Track</span>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm flex items-center gap-3 hover:-translate-y-0.5 transition-transform duration-300">
+            <span class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-mh-red" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            </span>
+            <span class="font-montserrat text-[13px] text-[#444] leading-snug">Multi-Purpose Halls</span>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm flex items-center gap-3 hover:-translate-y-0.5 transition-transform duration-300">
+            <span class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-mh-red" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            </span>
+            <span class="font-montserrat text-[13px] text-[#444] leading-snug">Spa and Salon</span>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm flex items-center gap-3 hover:-translate-y-0.5 transition-transform duration-300">
+            <span class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-mh-red" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            </span>
+            <span class="font-montserrat text-[13px] text-[#444] leading-snug">Box Cricket</span>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm flex items-center gap-3 hover:-translate-y-0.5 transition-transform duration-300">
+            <span class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-mh-red" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            </span>
+            <span class="font-montserrat text-[13px] text-[#444] leading-snug">Swimming Pool</span>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm flex items-center gap-3 hover:-translate-y-0.5 transition-transform duration-300">
+            <span class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-mh-red" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            </span>
+            <span class="font-montserrat text-[13px] text-[#444] leading-snug">Children's Play Areas</span>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm flex items-center gap-3 hover:-translate-y-0.5 transition-transform duration-300">
+            <span class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-mh-red" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            </span>
+            <span class="font-montserrat text-[13px] text-[#444] leading-snug">Basketball Court</span>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm flex items-center gap-3 hover:-translate-y-0.5 transition-transform duration-300">
+            <span class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-mh-red" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            </span>
+            <span class="font-montserrat text-[13px] text-[#444] leading-snug">Gym</span>
+          </div>
+          <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm flex items-center gap-3 hover:-translate-y-0.5 transition-transform duration-300">
+            <span class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-mh-red" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            </span>
+            <span class="font-montserrat text-[13px] text-[#444] leading-snug">Jogging Track</span>
+          </div></div>
+    </section>
+    
+
+    <!-- CTA -->
+    <section class="px-6 py-12 bg-mh-dark text-white text-center">
+      <h2 class="font-tartuffo text-[28px] font-light capitalize leading-tight mb-4">Interested in My Home Sayuk?</h2>
+      <p class="font-montserrat text-white/80 text-[13px] leading-relaxed mb-8 max-w-[320px] mx-auto">Get in touch with our team to schedule a site visit or request more information.</p>
+      <div class="flex flex-col gap-3 items-center">
+        <a href="tel:+914023050505" class="inline-flex items-center justify-center w-full max-w-[280px] h-[50px] rounded-full bg-mh-red text-white font-montserrat font-semibold uppercase text-[12px] tracking-widest shadow-lg hover:bg-red-600 transition-colors">Call Now</a>
+        <a href="../index.html#featured" class="inline-flex items-center justify-center w-full max-w-[280px] h-[50px] rounded-full bg-white/10 border border-white/30 text-white font-montserrat font-medium uppercase text-[11px] tracking-widest hover:bg-white/20 transition-colors">View All Projects</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="relative w-full bg-mh-dark text-white overflow-hidden pt-12 pb-8">
+    <div class="px-6 flex flex-col gap-8">
+      <a href="../index.html"><img alt="My Home Group" loading="lazy" class="w-[160px] h-auto" src="../assets/logo-footer.svg" /></a>
+      <div>
+        <h3 class="capitalize text-white text-[20px] leading-[1.2] font-tartuffo font-normal mb-4">Corporate Address</h3>
+        <ul class="flex flex-col gap-2 font-montserrat font-normal text-white/90 text-[13px] leading-[22px]">
+          <li>My Home Hub, JNTU — Hitech City Road,<br>Kukatpally, Hyderabad — 500072</li>
+          <li>Phone: <a href="tel:+914023050505" class="hover:text-mh-red transition-colors">+91 40 2305 0505</a></li>
+          <li>Email: <a href="mailto:info@myhomegroup.in" class="hover:text-mh-red transition-colors">info@myhomegroup.in</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-10 px-6">
+      <div class="h-px w-full bg-white/15"></div>
+      <div class="mt-4 flex items-center justify-between">
+        <p class="font-montserrat font-medium text-white/85 text-[11px]">© 2026 My Home Group</p>
+        <p class="font-montserrat font-normal text-white/75 text-[11px]">Created by Realatte™</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" onclick="this.classList.remove('active')">
+    <button onclick="document.getElementById('lightbox').classList.remove('active')" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center z-10">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 1L13 13M13 1L1 13" stroke="currentColor" stroke-width="1.5"></path></svg>
+    </button>
+    <img id="lightbox-img" src="" alt="Gallery image" />
+  </div>
+
+  <script>
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.add('active');
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('active'); });
+    // Fade-in on scroll
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    // Lazy images
+    document.querySelectorAll('img[loading="lazy"]').forEach(img => {
+      if (img.complete) img.classList.add('loaded');
+      else img.addEventListener('load', () => img.classList.add('loaded'), { once: true });
+    });
+  </script>
+</body>
+</html>
