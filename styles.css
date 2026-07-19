@@ -244,16 +244,14 @@ body {
   .whymyhome-swiper {
     position: relative !important;
     height: auto !important;
-    min-height: 920px;
   }
 
   .whymyhome-swiper .swiper-wrapper {
-    height: 100%;
+    height: auto;
   }
 
   .whymyhome-swiper .swiper-slide {
-    height: 100% !important;
-    min-height: 920px;
+    height: auto !important;
   }
 }
 

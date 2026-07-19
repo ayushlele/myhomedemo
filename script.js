@@ -341,28 +341,6 @@ document.addEventListener('DOMContentLoaded', () => {
       );
     });
 
-    // Statistics counter animation
-    const counters = document.querySelectorAll('[data-count]');
-    counters.forEach((counter) => {
-      const target = parseInt(counter.getAttribute('data-count'), 10);
-      const obj = { val: 0 };
-
-      ScrollTrigger.create({
-        trigger: counter,
-        start: 'top 85%',
-        once: true,
-        onEnter: () => {
-          gsap.to(obj, {
-            val: target,
-            duration: 2,
-            ease: 'power2.out',
-            onUpdate: () => {
-              counter.textContent = Math.round(obj.val) + '+';
-            },
-          });
-        },
-      });
-    });
   };
 
   // Wait for GSAP to load
@@ -376,6 +354,33 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }, 100);
     setTimeout(() => clearInterval(gsapInterval), 10000);
+  }
+
+  /* ─── Statistics Counter (IntersectionObserver — no GSAP dependency) ─── */
+  const statsSection = document.getElementById('statistics');
+  if (statsSection) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          observer.disconnect();
+          const counters = statsSection.querySelectorAll('[data-count]');
+          counters.forEach((counter) => {
+            const target = parseInt(counter.getAttribute('data-count'), 10);
+            const duration = 2000;
+            const start = performance.now();
+            const animate = (now) => {
+              const elapsed = now - start;
+              const progress = Math.min(elapsed / duration, 1);
+              const eased = 1 - Math.pow(1 - progress, 3);
+              counter.textContent = Math.round(eased * target) + '+';
+              if (progress < 1) requestAnimationFrame(animate);
+            };
+            requestAnimationFrame(animate);
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    observer.observe(statsSection);
   }
 
   /* ─── Smooth Scroll for Anchor Links ─── */
